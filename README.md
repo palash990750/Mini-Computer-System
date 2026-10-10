@@ -23,6 +23,7 @@ After importing the schema, the first successful login below creates the admin a
 
 - Email: `admin@example.com`
 - Password: `admin123`
+- Extra Password or Face Authentication System
 
 Change the password immediately after first login.
 
